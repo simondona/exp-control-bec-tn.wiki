@@ -1,8 +1,8 @@
-Welcome to the **Experiment Control BEC-TN** wiki!
+Welcome to the **Experiment Control** wiki!
 For more informations see the README in the code.
 
 
-# Roadmap
+## Roadmap
 
 * v0.7
  - ~~graph of actions~~
