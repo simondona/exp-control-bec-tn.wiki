@@ -15,10 +15,10 @@ For more informations see the README in the code.
  - evaporation ramp generator
  - watchfile for program files updates
 * 0.10
+ - split system kernel and remote GUI
+* 0.11
  - dynamic layout
  - custom colors for table actions
-* 0.11
- - split system kernel and remote GUI
 * 1.0
  - docstrings
 * 2.0
